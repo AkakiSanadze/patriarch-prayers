@@ -1,0 +1,153 @@
+/* ── PRAYER CARD ── */
+.prayer-card {
+  width: 100%;
+  max-width: var(--content-max-w);
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  animation: fadeIn .4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.card-crown {
+  background: var(--bg-crown);
+  padding: 20px 28px 16px;
+  border-bottom: 2px solid var(--border-crown-bottom);
+  text-align: center;
+}
+
+.card-crown-ornament {
+  color: var(--ornament-color);
+  font-size: .9rem;
+  letter-spacing: .2em;
+  margin-bottom: 10px;
+  opacity: var(--ornament-opacity);
+}
+
+.card-body {
+  padding: 28px 32px 36px;
+  background: var(--bg-card-body);
+}
+
+.prayer-section {
+  margin-bottom: 28px;
+}
+.prayer-section:last-child { margin-bottom: 0; }
+
+.section-title {
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border-section);
+}
+
+.prayer-text p {
+  margin-bottom: 1em;
+}
+.prayer-text p:last-child { margin-bottom: 0; }
+
+/* ── SIDEBAR NAV ITEMS ── */
+.nav-list li,
+.nav-list li:nth-child(odd),
+.nav-list li:nth-child(even) {
+  background: none !important;
+}
+.nav-item {
+  background: none !important;
+}
+.nav-item button {
+  width: 100%;
+  text-align: left;
+  background: none !important;
+  border: none !important;
+  cursor: pointer;
+  padding: 11px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  border-left: 3px solid transparent !important;
+  border-radius: 0 !important;
+}
+.nav-item button:hover {
+  background: none !important;
+  border-left-color: transparent !important;
+}
+.nav-item button.active {
+  background: none !important;
+  border-left-color: transparent !important;
+}
+
+.ornament-sep {
+  text-align: center;
+  color: var(--ornament-color);
+  font-size: 1rem;
+  letter-spacing: .3em;
+  margin: 20px 0;
+  opacity: var(--ornament-opacity);
+}
+
+.italic-note {
+  margin: 12px 0;
+  opacity: .85;
+}
+
+.signature {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-section);
+}
+
+/* ── LITURGY LINES ── */
+.liturgy-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 4px;
+}
+
+/* ── RED TEXT ── */
+.red {
+  color: var(--text-amen);
+  font-weight: 600;
+}
+
+/* ── NAVIGATION BUTTONS ── */
+.nav-arrow-btn {
+  background: var(--nav-btn-bg);
+  color: var(--text-nav-active);
+  border: 1px solid var(--nav-btn-border);
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: var(--border-radius);
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  justify-content: center;
+}
+.nav-arrow-btn:hover {
+  background: var(--nav-btn-hover-bg);
+  border-color: var(--gold-light);
+}
+.nav-arrow-btn:disabled {
+  opacity: var(--nav-btn-disabled-opacity);
+  cursor: default;
+}
+.nav-arrow-btn:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 600px) {
+  .card-body { padding: 20px 18px 28px; }
+  .liturgy-line { flex-direction: column; gap: 0; }
+  .liturgy-response { align-self: flex-end; }
+}

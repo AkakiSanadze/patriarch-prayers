@@ -1,0 +1,67 @@
+/* ── LIGHT THEME (default) ── */
+:root {
+  --bg-body: var(--parchment);
+  --bg-header: var(--burgundy-dark);
+  --bg-sidebar: var(--burgundy-dark);
+  --bg-card: var(--parchment);
+  --bg-card-body: var(--parchment);
+  --bg-crown: var(--burgundy-dark);
+  --text-primary: var(--ink);
+  --text-header: var(--gold-light);
+  --text-nav: rgba(245, 232, 192, .8);
+  --text-nav-active: var(--gold-light);
+  --text-card-title: var(--gold-light);
+  --text-card-subtitle: rgba(201, 153, 58, .75);
+  --text-section-title: var(--burgundy);
+  --text-amen: var(--burgundy);
+  --text-signature: var(--burgundy);
+  --text-note: var(--burgundy);
+  --border-card: var(--parchment-darker);
+  --border-crown-bottom: var(--gold);
+  --border-sidebar: var(--gold);
+  --border-section: var(--parchment-darker);
+  --shadow-card: 0 4px 24px rgba(74, 15, 28, .12), 0 1px 4px rgba(74, 15, 28, .08);
+  --overlay-bg: rgba(26, 15, 8, .55);
+  --nav-btn-bg: var(--burgundy-dark);
+  --nav-btn-border: var(--gold);
+  --nav-btn-hover-bg: var(--burgundy);
+  --nav-btn-disabled-opacity: .3;
+  --counter-color: rgba(107, 26, 42, .6);
+  --liturgy-response-color: var(--burgundy);
+  --ornament-color: var(--gold);
+  --ornament-opacity: .6;
+}
+
+/* ── DARK THEME ── */
+[data-theme="dark"] {
+  --bg-body: #0f0c14;
+  --bg-header: #08060b;
+  --bg-sidebar: #08060b;
+  --bg-card: #140f1a;
+  --bg-card-body: #140f1a;
+  --bg-crown: #0a0810;
+  --text-primary: #e8dcc8;
+  --text-header: #d4af5e;
+  --text-nav: rgba(212, 175, 94, .7);
+  --text-nav-active: var(--gold-light);
+  --text-card-title: #d4af5e;
+  --text-card-subtitle: rgba(212, 175, 94, .6);
+  --text-section-title: #c9993a;
+  --text-amen: #d4af5e;
+  --text-signature: #d4af5e;
+  --text-note: #d4af5e;
+  --border-card: #2a1e30;
+  --border-crown-bottom: #5a3e08;
+  --border-sidebar: #3a2a44;
+  --border-section: #2a1e30;
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, .4), 0 1px 4px rgba(0, 0, 0, .3);
+  --overlay-bg: rgba(0, 0, 0, .7);
+  --nav-btn-bg: #1a1520;
+  --nav-btn-border: #5a3e08;
+  --nav-btn-hover-bg: #2a1e30;
+  --nav-btn-disabled-opacity: .2;
+  --counter-color: rgba(212, 175, 94, .5);
+  --liturgy-response-color: #d4af5e;
+  --ornament-color: #d4af5e;
+  --ornament-opacity: .4;
+}

@@ -1,0 +1,181 @@
+/* ── RESET ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg-body);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ── HEADER ── */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: var(--bg-header);
+  border-bottom: 2px solid var(--border-crown-bottom);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  height: var(--header-h);
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-nav-active);
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  transition: color var(--transition-fast);
+  border-radius: var(--border-radius);
+}
+.menu-btn:hover { color: #fff; }
+.menu-btn:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
+}
+
+header h1 {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.header-cross {
+  color: var(--ornament-color);
+  font-size: 1.3rem;
+  opacity: .7;
+  flex-shrink: 0;
+}
+
+/* ── HEADER TOOLBAR ── */
+.header-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.toolbar-btn {
+  background: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  color: var(--text-nav-active);
+  font-size: 16px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--border-radius);
+  transition: all var(--transition-fast);
+}
+.toolbar-btn:hover {
+  border-color: var(--gold);
+  background: rgba(201, 153, 58, .15);
+}
+.toolbar-btn:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
+}
+
+/* ── SIDEBAR OVERLAY ── */
+.sidebar-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  background: var(--overlay-bg);
+}
+.sidebar-overlay.open { display: block; }
+
+/* ── SIDEBAR ── */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 200;
+  width: var(--sidebar-w);
+  background: var(--bg-sidebar);
+  border-right: 2px solid var(--border-sidebar);
+  transform: translateX(-100%);
+  transition: transform var(--transition-medium) ease;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+.sidebar.open { transform: translateX(0); }
+
+.sidebar-header {
+  padding: 20px 20px 16px;
+  border-bottom: 1px solid rgba(201, 153, 58, .3);
+  background: var(--bg-crown);
+}
+
+.sidebar-ornament {
+  text-align: center;
+  color: var(--ornament-color);
+  font-size: 1rem;
+  padding: 10px 0 4px;
+  opacity: var(--ornament-opacity);
+}
+
+.nav-list {
+  list-style: none;
+  padding: 8px 0 20px;
+}
+
+/* ── MAIN ── */
+main {
+  margin-top: var(--header-h);
+  min-height: calc(100vh - var(--header-h));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 16px 60px;
+}
+
+/* ── NAV BUTTONS ── */
+.nav-arrows {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: var(--content-max-w);
+  margin-top: 24px;
+  gap: 12px;
+}
+
+.prayer-counter {
+  text-align: center;
+  flex: 1;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 600px) {
+  .sidebar { width: 85vw; }
+  .nav-arrows { flex-wrap: wrap; }
+}
+
+/* ── SIDEBAR SCROLLBAR ── */
+.sidebar::-webkit-scrollbar { width: 4px; }
+.sidebar::-webkit-scrollbar-track { background: var(--bg-sidebar); }
+.sidebar::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+.sidebar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--gold) var(--bg-sidebar);
+}

@@ -1,0 +1,28 @@
+:root {
+  /* Core colors - Light theme */
+  --gold: #c9993a;
+  --gold-light: #e8c46a;
+  --gold-pale: #f5e8c0;
+  --burgundy: #6b1a2a;
+  --burgundy-dark: #4a0f1c;
+  --burgundy-mid: #7a2a3a;
+  --ink: #1a0f08;
+  --parchment: #faf5e8;
+  --parchment-dark: #f0e8d0;
+  --parchment-darker: #e4d5b0;
+
+  /* Layout */
+  --sidebar-w: 300px;
+  --header-h: 56px;
+  --content-max-w: 680px;
+  --border-radius: 2px;
+
+  /* Typography */
+  --font-serif: 'Noto Serif Georgian', 'Sylfaen', serif;
+  --font-accent: 'Cormorant Garamond', serif;
+  --font-size-multiplier: 1;
+
+  /* Transitions */
+  --transition-fast: .2s;
+  --transition-medium: .3s;
+}
