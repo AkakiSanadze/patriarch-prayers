@@ -96,6 +96,10 @@
   opacity: .85;
 }
 
+.italic {
+  font-style: italic;
+}
+
 .signature {
   margin-top: 16px;
   padding-top: 12px;
